@@ -1,0 +1,8 @@
+build/
+build-*/
+*.o
+*.user
+*.autosave
+CMakeFiles/
+CMakeCache.txt
+Makefile
